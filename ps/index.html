@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ps" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>خیاط — د خیاطۍ مدیریت سیسټم د اندرویډ، iOS او وینډوز لپاره</title>
+    <meta name="description" content="خیاط یوه ساده، آفلاین لومړی فلټر اپلیکیشن دی چې د پیرودونکو، اندازو، فرمایشونو مدیریت او د رسید چاپولو لپاره ګټور دی. د اندرویډ، iOS او وینډوز لپاره شته. پښتو، دری او انګلیسي ملاتړ کیږي." />
+    <meta name="theme-color" content="#6366f1" />
+
+    <meta property="og:title" content="خیاط — د خیاطۍ مدیریت سیسټم" />
+    <meta property="og:description" content="پیرودونکي، اندازې، فرمایشونه او رسیدونه — په یو ځای کې اداره کړئ. د اندرویډ، iOS او وینډوز لپاره." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="../assets/icon.png" />
+
+    <link rel="icon" type="image/png" href="../assets/icon.png" />
+    <link rel="apple-touch-icon" href="../assets/icon.png" />
+
+    <link rel="alternate" hreflang="en" href="../" />
+    <link rel="alternate" hreflang="ps" href="./" />
+    <link rel="alternate" hreflang="fa" href="../fa/" />
+    <link rel="alternate" hreflang="x-default" href="../" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a class="brand" href="#top">
+                <img src="../assets/icon.png" alt="د خیاط نښان" class="brand-logo" />
+                <span class="brand-name">خیاط</span>
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#features">ځانګړتیاوې</a>
+                <a href="#screens">پردې</a>
+                <a href="#download">ډاونلوډ</a>
+                <a href="#languages">ژبې</a>
+                <a href="#contact">اړیکه</a>
+                <span class="lang-switch">
+                    <a href="../">EN</a>
+                    <a href="./" class="active lang-script">پښتو</a>
+                    <a href="../fa/" class="lang-script">دری</a>
+                </span>
+            </nav>
+            <button class="nav-toggle" id="navToggle" aria-label="مینو">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="top">
+        <div class="container hero-inner">
+            <div class="hero-copy">
+                <span class="eyebrow">د خیاطانو لپاره • For tailors</span>
+                <h1>د <span class="accent">خیاطۍ مدیریت</span> بشپړ سیسټم.</h1>
+                <p class="lead">
+                    پیرودونکي اداره کړئ، اندازې واخلئ، د فرمایشونو پسې وګورئ او رسیدونه چاپ کړئ —
+                    ټول په یو ځای کې. آفلاین کار کوي، کلاوډ ته همغاړی کیږي، او ستاسو په جیب کې
+                    موبایل او د دوکان پر کاونټر کې PC دواړو کې چلیږي.
+                </p>
+                <div class="cta-row">
+                    <a class="btn btn-primary" href="#download">
+                        <i class="fas fa-download"></i> ډاونلوډ
+                    </a>
+                    <a class="btn btn-ghost" href="#features">
+                        ځانګړتیاوې وګورئ <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+                <ul class="hero-highlights">
+                    <li><i class="fas fa-circle-check"></i> آفلاین لومړی</li>
+                    <li><i class="fas fa-circle-check"></i> کلاوډ همغاړی</li>
+                    <li><i class="fas fa-circle-check"></i> ۳ ژبې</li>
+                    <li><i class="fas fa-circle-check"></i> د رسید چاپ</li>
+                </ul>
+            </div>
+
+            <div class="hero-art" aria-hidden="true">
+                <div class="phone-frame">
+                    <div class="phone-notch"></div>
+                    <div class="phone-screen">
+                        <div class="mock-appbar">
+                            <i class="fas fa-bars"></i>
+                            <span>خیاط</span>
+                            <i class="fas fa-bell"></i>
+                        </div>
+                        <div class="mock-greeting">
+                            <div class="mock-avatar"><i class="fas fa-scissors"></i></div>
+                            <div>
+                                <div class="mock-hello">بیا راغلې</div>
+                                <div class="mock-shop">د اعتماد خیاطي</div>
+                            </div>
+                        </div>
+                        <div class="mock-stats">
+                            <div class="mock-stat mock-stat--purple">
+                                <div class="mock-stat-num">۱۲۸</div>
+                                <div class="mock-stat-label">پیرودونکي</div>
+                            </div>
+                            <div class="mock-stat mock-stat--green">
+                                <div class="mock-stat-num">۴۲</div>
+                                <div class="mock-stat-label">روان فرمایشونه</div>
+                            </div>
+                        </div>
+                        <div class="mock-section-title">چټک کارونه</div>
+                        <div class="mock-grid">
+                            <div class="mock-tile mock-tile--p"><i class="fas fa-user-plus"></i><span>نوی پیرودونکی</span></div>
+                            <div class="mock-tile mock-tile--g"><i class="fas fa-ruler-combined"></i><span>اندازې</span></div>
+                            <div class="mock-tile mock-tile--o"><i class="fas fa-cart-plus"></i><span>نوی فرمایش</span></div>
+                            <div class="mock-tile mock-tile--b"><i class="fas fa-print"></i><span>د رسید چاپ</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">ځانګړتیاوې</span>
+                <h2>هر څه چې د خیاطۍ دوکان ته اړتیا لري.</h2>
+                <p class="muted">
+                    په ځانګړي ډول د خیاطانو لپاره جوړ شوی — نه یو عمومي د بل کولو وسیله.
+                    له لومړۍ اندازې څخه تر چاپ شوي رسید پورې، ټوله بهیر دلته دی.
+                </p>
+            </div>
+
+            <div class="feature-grid">
+                <article class="feature">
+                    <div class="feature-icon feature-icon--purple"><i class="fas fa-users"></i></div>
+                    <h3>د پیرودونکو پروفایلونه</h3>
+                    <p>د هر پیرودونکي لپاره نوم، د تلیفون شمیره او عکس وساتئ. سملاسي لټون وکړئ او د بیا فرمایشونو لپاره یې وکاروئ.</p>
+                </article>
+
+                <article class="feature">
+                    <div class="feature-icon feature-icon--green"><i class="fas fa-ruler-combined"></i></div>
+                    <h3>اندازې</h3>
+                    <p>قد، لمن، پرتوګ، پاچه، غاړه، کمر او نور ثبت کړئ. د ساحو ترتیب د خپل عملي اندازه‌اخستلو سره برابر کړئ.</p>
+                </article>
+
+                <article class="feature">
+                    <div class="feature-icon feature-icon--orange"><i class="fas fa-cart-shopping"></i></div>
+                    <h3>د فرمایشونو څار</h3>
+                    <p>قیمت، پیشکي، حالت او د سپارلو نیټه تعقیب کړئ. د حالت یا د وخت پر بنسټ په یو نظر فلټر وکړئ.</p>
+                </article>
+
+                <article class="feature">
+                    <div class="feature-icon feature-icon--blue"><i class="fas fa-print"></i></div>
+                    <h3>د رسید چاپ</h3>
+                    <p>په اندرویډ او iOS کې مستقیم بلوتوث ترموي چاپګر ته چاپ، او په وینډوز کې د شبکې ESC/POS چاپګرونو ته.</p>
+                </article>
+
+                <article class="feature">
+                    <div class="feature-icon feature-icon--purple"><i class="fas fa-cloud-arrow-up"></i></div>
+                    <h3>کلاوډ همغاړی</h3>
+                    <p>ستاسو معلومات په ساتل کې کوډ شوي او د Firebase له لارې ستاسو په ټولو وسایلو کې همغاړي کیږي. یو ځل ننوځي، هر چیرته کار وکړئ.</p>
+                </article>
+
+                <article class="feature">
+                    <div class="feature-icon feature-icon--green"><i class="fas fa-wifi"></i></div>
+                    <h3>آفلاین کار کوي</h3>
+                    <p>د Hive ځایي ساتنه. حتی د انټرنیټ پرته اندازې واخلئ او فرمایشونه جوړ کړئ — کله چې ګڼ شئ، نو ځانونه همغاړي کیږي.</p>
+                </article>
+
+                <article class="feature">
+                    <div class="feature-icon feature-icon--orange"><i class="fas fa-language"></i></div>
+                    <h3>پښتو، دری او انګلیسي</h3>
+                    <p>د Noto Naskh Arabic فونټ سره بشپړ ښي‌څخه‌چپ ملاتړ. په تنظیماتو کې په یو ټک ژبه بدله کړئ.</p>
+                </article>
+
+                <article class="feature">
+                    <div class="feature-icon feature-icon--blue"><i class="fas fa-shield-halved"></i></div>
+                    <h3>په ډیفالټ خوندي</h3>
+                    <p>د کرډنشلز لپاره کوډ شوې ځایي ساتنه، د لاګ‌ان د محدودیت کنټرول، د ایمیل تایید او د Google ننوتل د ملاتړ شویو پلیټ‌فارمونو لپاره.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screens -->
+    <section class="section section--alt" id="screens">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">یوه کتنه</span>
+                <h2>د دوکان د کاونټر شاته د ورځني کار لپاره ډیزاین شوی.</h2>
+                <p class="muted">پاک، چټک، او په موبایل کې د ګوتو سره دوستانه — په ډیسکټاپ پر کړکۍ کې هم آرامه.</p>
+            </div>
+
+            <div class="phones">
+                <div class="phone-frame phone-frame--sm">
+                    <div class="phone-notch"></div>
+                    <div class="phone-screen phone-screen--auth">
+                        <div class="auth-mock">
+                            <div class="auth-logo"><i class="fas fa-scissors"></i></div>
+                            <div class="auth-title">خیاط</div>
+                            <div class="auth-sub">د خیاطۍ سیسټم</div>
+                            <div class="auth-input"><i class="fas fa-envelope"></i><span>د بریښنالیک پته</span></div>
+                            <div class="auth-input"><i class="fas fa-lock"></i><span>پټنوم</span></div>
+                            <div class="auth-btn">ننوتل</div>
+                            <div class="auth-or">یا</div>
+                            <div class="auth-google"><img src="../assets/google_logo.png" alt="" /> <span>د Google له لارې ننوتل</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="phone-frame phone-frame--sm">
+                    <div class="phone-notch"></div>
+                    <div class="phone-screen">
+                        <div class="mock-appbar"><i class="fas fa-arrow-right"></i><span>پیرودونکي</span><i class="fas fa-search"></i></div>
+                        <div class="list-row"><div class="avatar"><i class="fas fa-user"></i></div><div><div class="row-title">احمد ولی</div><div class="row-sub">+93 700 12 34 56</div></div></div>
+                        <div class="list-row"><div class="avatar avatar--g"><i class="fas fa-user"></i></div><div><div class="row-title">محمد یوسف</div><div class="row-sub">+93 744 22 33 44</div></div></div>
+                        <div class="list-row"><div class="avatar avatar--o"><i class="fas fa-user"></i></div><div><div class="row-title">عبدالله</div><div class="row-sub">+93 766 88 99 00</div></div></div>
+                        <div class="list-row"><div class="avatar avatar--b"><i class="fas fa-user"></i></div><div><div class="row-title">فردوس</div><div class="row-sub">+93 778 11 22 33</div></div></div>
+                        <div class="list-row"><div class="avatar avatar--p"><i class="fas fa-user"></i></div><div><div class="row-title">ولي خان</div><div class="row-sub">+93 770 55 66 77</div></div></div>
+                        <div class="fab"><i class="fas fa-plus"></i></div>
+                    </div>
+                </div>
+
+                <div class="phone-frame phone-frame--sm">
+                    <div class="phone-notch"></div>
+                    <div class="phone-screen">
+                        <div class="mock-appbar"><i class="fas fa-arrow-right"></i><span>فرمایش #A412</span><i class="fas fa-print"></i></div>
+                        <div class="receipt">
+                            <div class="receipt-shop">د اعتماد خیاطي</div>
+                            <div class="receipt-line">Order: A412</div>
+                            <div class="receipt-line">Customer: احمد ولی</div>
+                            <div class="receipt-line">Type: Perahan Tunban</div>
+                            <div class="receipt-thin"></div>
+                            <div class="receipt-total">TOTAL: 1,200 AFN</div>
+                            <div class="receipt-line">Advance: 500 AFN</div>
+                            <div class="receipt-line"><b>Balance: 700 AFN</b></div>
+                            <div class="receipt-thin"></div>
+                            <div class="receipt-line">Delivery: 12/05/2026</div>
+                            <div class="receipt-status">Status: IN PROGRESS</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download -->
+    <section class="section" id="download">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">اپ ترلاسه کړئ</span>
+                <h2>خیاط ډاونلوډ کړئ</h2>
+                <p class="muted">د نصبولو لپاره وړیا. هغه پلیټ‌فارمونو کې شته چې تاسو یې لرئ.</p>
+            </div>
+
+            <div class="downloads">
+                <a class="download-card" href="https://play.google.com/store/apps/details?id=com.etimad.khayat_app" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-google-play download-icon"></i>
+                    <div>
+                        <div class="download-tier">ترلاسه کړئ</div>
+                        <div class="download-name">Google Play</div>
+                        <div class="download-meta">اندرویډ ۶.۰+</div>
+                    </div>
+                </a>
+
+                <a class="download-card" href="https://apps.apple.com/app/khayat-system/id123456789" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-app-store-ios download-icon"></i>
+                    <div>
+                        <div class="download-tier">ډاونلوډ</div>
+                        <div class="download-name">App Store</div>
+                        <div class="download-meta">iOS ۱۳+</div>
+                    </div>
+                </a>
+
+                <a class="download-card" href="https://github.com/ahmadgul12/khayat_app/releases" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-windows download-icon"></i>
+                    <div>
+                        <div class="download-tier">ترلاسه کړئ</div>
+                        <div class="download-name">وینډوز ۱۰ / ۱۱</div>
+                        <div class="download-meta">د GitHub Releases وروستی نصبوونکی</div>
+                    </div>
+                </a>
+            </div>
+
+            <p class="downloads-note">
+                په وینډوز کې، د ریلیز یاداښتونو کې ښوول شوې لارښوونې تعقیب کړئ. موږ د لاسلیک‌شوي
+                نصبوونکي پر کار یو — د دې ترمنځ، تاسو ته اړتیا لرئ نصبوونکي ته د Windows
+                SmartScreen له لارې اجازه ورکړئ.
+            </p>
+        </div>
+    </section>
+
+    <!-- Languages -->
+    <section class="section section--alt" id="languages">
+        <div class="container languages-inner">
+            <div>
+                <span class="eyebrow">د سیمې لپاره جوړ شوی</span>
+                <h2>پښتو، دری او انګلیسي — په ښه ډول.</h2>
+                <p class="muted">
+                    ښي‌څخه‌چپ ترتیب، د Noto Naskh Arabic ټایپوګرافي، او د هرې پردې لپاره ژباړې.
+                    له تنظیماتو څخه ژبه په لرغوني وخت کې بدل کړئ — د اپ بیا پیلولو پرته.
+                </p>
+                <ul class="check-list">
+                    <li><i class="fas fa-check"></i> بشپړ RTL پردې</li>
+                    <li><i class="fas fa-check"></i> ژباړل شوي فورمې، تېروتنې او ډیالوګونه</li>
+                    <li><i class="fas fa-check"></i> رسیدونه ستاسو په ژبه چاپ کیږي</li>
+                </ul>
+            </div>
+            <div class="lang-cards">
+                <div class="lang-card">
+                    <div class="lang-script">پښتو</div>
+                    <div class="lang-name">پښتو</div>
+                </div>
+                <div class="lang-card">
+                    <div class="lang-script">دری</div>
+                    <div class="lang-name">دری</div>
+                </div>
+                <div class="lang-card">
+                    <div class="lang-script">English</div>
+                    <div class="lang-name">انګلیسي</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">عام پوښتنې</span>
+                <h2>پوښتنې چې ډېرې پوښتل کیږي.</h2>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>اپ وړیا دی؟</summary>
+                    <p>هو — اصلي ځانګړتیاوې وړیا دي. ځینې پرمختللي ځانګړتیاوې د Premium برخې دي چې د اپ څخه یې قفل خلاصولی شئ.</p>
+                </details>
+                <details>
+                    <summary>د انټرنیټ پرته کار کوي؟</summary>
+                    <p>هو. هر څه لومړی د Hive له لارې په محلي ډول ساتل کیږي. کلاوډ همغاړی په شالید کې هغه وخت چلیږي چې انټرنیټ ولرئ.</p>
+                </details>
+                <details>
+                    <summary>کوم ترموي چاپګرونه ملاتړ کیږي؟</summary>
+                    <p>په اندرویډ او iOS کې، هر معیاري ۵۸mm یا ۸۰mm بلوتوث ESC/POS چاپګر. په وینډوز کې، هر شبکې ترموي چاپګر چې د TCP پر پورټ ۹۱۰۰ (یا د ګمرکي پورټ) سمعت کوي.</p>
+                </details>
+                <details>
+                    <summary>که موبایل بدل کړم، ایا زما معلومات خوندي وي؟</summary>
+                    <p>په نوي وسیله کې همدې حساب سره ننوځي — ستاسو پیرودونکي، فرمایشونه او اندازې په اوتومات ډول راښکته کیږي.</p>
+                </details>
+                <details>
+                    <summary>آیا خیاط زما د دوکان په کمپیوټر کې کار کولی شم؟</summary>
+                    <p>هو — د وینډوز نسخه نصب کړئ. د موبایل غوندې ډیزاین په ډیسکټاپ کې UI آشنا ساتي او تاسو شبکې ترموي چاپګر کارولی شئ.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--alt" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">مرسته او ملاتړ</span>
+                <h2>اړیکه ونیسئ.</h2>
+                <p class="muted">موږ په WhatsApp کې ډېر ژر ځواب وایو.</p>
+            </div>
+
+            <div class="contact-grid">
+                <a class="contact-card" href="https://wa.me/93749000421" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-whatsapp contact-icon contact-icon--green"></i>
+                    <div>
+                        <div class="contact-label">واټس‌اپ</div>
+                        <div class="contact-value">+93 749 000 421</div>
+                    </div>
+                </a>
+                <a class="contact-card" href="mailto:etimadsoftware@gmail.com?subject=Khayat%20App%20Support">
+                    <i class="fas fa-envelope contact-icon contact-icon--blue"></i>
+                    <div>
+                        <div class="contact-label">بریښنالیک</div>
+                        <div class="contact-value">etimadsoftware@gmail.com</div>
+                    </div>
+                </a>
+                <a class="contact-card" href="https://github.com/ahmadgul12/khayat_app/issues" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-github contact-icon contact-icon--dark"></i>
+                    <div>
+                        <div class="contact-label">د ستونزې راپور</div>
+                        <div class="contact-value">github.com/ahmadgul12/khayat_app</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <img src="../assets/icon.png" alt="" />
+                <div>
+                    <div class="footer-title">خیاط — د خیاطۍ مدیریت سیسټم</div>
+                    <div class="footer-sub">د اعتماد سافټویر لخوا جوړ شوی</div>
+                </div>
+            </div>
+            <div class="footer-links">
+                <a href="#features">ځانګړتیاوې</a>
+                <a href="#download">ډاونلوډ</a>
+                <a href="#contact">اړیکه</a>
+                <a href="https://github.com/ahmadgul12/khayat_app" target="_blank" rel="noopener">GitHub</a>
+            </div>
+            <div class="footer-copy">
+                © <span id="year"></span> د اعتماد سافټویر. ټول حقونه خوندي دي.
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Khayat — Tailor Management System for Android, iOS &amp; Windows</title>
+    <meta name="description" content="Khayat is a simple, offline-first tailor management app for managing customers, measurements, orders, and printing receipts. Available on Android, iOS, and Windows. Pashto, Dari, and English supported." />
+    <meta name="theme-color" content="#6366f1" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Khayat — Tailor Management System" />
+    <meta property="og:description" content="Manage customers, measurements, orders, and print receipts. Offline-first. Android, iOS, Windows." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/icon.png" />
+
+    <link rel="icon" type="image/png" href="assets/icon.png" />
+    <link rel="apple-touch-icon" href="assets/icon.png" />
+
+    <link rel="alternate" hreflang="en" href="../" />
+    <link rel="alternate" hreflang="ps" href="ps/" />
+    <link rel="alternate" hreflang="fa" href="fa/" />
+    <link rel="alternate" hreflang="x-default" href="../" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Naskh+Arabic:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <!-- ==================== Navbar ==================== -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a class="brand" href="#top">
+                <img src="assets/icon.png" alt="Khayat logo" class="brand-logo" />
+                <span class="brand-name">Khayat</span>
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#features">Features</a>
+                <a href="#screens">Screens</a>
+                <a href="#download">Download</a>
+                <a href="#languages">Languages</a>
+                <a href="#contact">Contact</a>
+                <span class="lang-switch">
+                    <a href="./" class="active">EN</a>
+                    <a href="ps/" class="lang-script">پښتو</a>
+                    <a href="fa/" class="lang-script">دری</a>
+                </span>
+            </nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- ==================== Hero ==================== -->
+    <section class="hero" id="top">
+        <div class="container hero-inner">
+            <div class="hero-copy">
+                <span class="eyebrow">For tailors • د خیاطانو لپاره • برای خیاطان</span>
+                <h1>The complete <span class="accent">tailor management</span> system.</h1>
+                <p class="lead">
+                    Manage customers, take measurements, track orders, and print receipts —
+                    all in one place. Works offline, syncs to the cloud, runs on the phone in
+                    your pocket and the PC on your shop counter.
+                </p>
+                <div class="cta-row">
+                    <a class="btn btn-primary" href="#download">
+                        <i class="fas fa-download"></i> Download
+                    </a>
+                    <a class="btn btn-ghost" href="#features">
+                        See features <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <ul class="hero-highlights">
+                    <li><i class="fas fa-circle-check"></i> Offline-first</li>
+                    <li><i class="fas fa-circle-check"></i> Cloud sync</li>
+                    <li><i class="fas fa-circle-check"></i> 3 languages</li>
+                    <li><i class="fas fa-circle-check"></i> Receipt printing</li>
+                </ul>
+            </div>
+
+            <div class="hero-art" aria-hidden="true">
+                <div class="phone-frame">
+                    <div class="phone-notch"></div>
+                    <div class="phone-screen">
+                        <div class="mock-appbar">
+                            <i class="fas fa-bars"></i>
+                            <span>Khayat</span>
+                            <i class="fas fa-bell"></i>
+                        </div>
+                        <div class="mock-greeting">
+                            <div class="mock-avatar"><i class="fas fa-scissors"></i></div>
+                            <div>
+                                <div class="mock-hello">Welcome back</div>
+                                <div class="mock-shop">Etimad Tailoring</div>
+                            </div>
+                        </div>
+                        <div class="mock-stats">
+                            <div class="mock-stat mock-stat--purple">
+                                <div class="mock-stat-num">128</div>
+                                <div class="mock-stat-label">Customers</div>
+                            </div>
+                            <div class="mock-stat mock-stat--green">
+                                <div class="mock-stat-num">42</div>
+                                <div class="mock-stat-label">Active orders</div>
+                            </div>
+                        </div>
+                        <div class="mock-section-title">Quick actions</div>
+                        <div class="mock-grid">
+                            <div class="mock-tile mock-tile--p"><i class="fas fa-user-plus"></i><span>New customer</span></div>
+                            <div class="mock-tile mock-tile--g"><i class="fas fa-ruler-combined"></i><span>Measurements</span></div>
+                            <div class="mock-tile mock-tile--o"><i class="fas fa-cart-plus"></i><span>New order</span></div>
+                            <div class="mock-tile mock-tile--b"><i class="fas fa-print"></i><span>Print receipt</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== Features ==================== -->
+    <section class="section" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">Features</span>
+                <h2>Everything a tailor shop needs.</h2>
+                <p class="muted">
+                    Built specifically for tailors — not a generic invoicing tool. From the
+                    first measurement to the printed receipt, the whole workflow is here.
+                </p>
+            </div>
+
+            <div class="feature-grid">
+                <article class="feature">
+                    <div class="feature-icon feature-icon--purple"><i class="fas fa-users"></i></div>
+                    <h3>Customer profiles</h3>
+                    <p>Save name, phone, and a photo for every customer. Search instantly and reuse profiles for repeat orders.</p>
+                </article>
+
+                <article class="feature">
+                    <div class="feature-icon feature-icon--green"><i class="fas fa-ruler-combined"></i></div>
+                    <h3>Measurements</h3>
+                    <p>Record qad, laman, partoog, paaja, ghara, qamar, and more. Reorder fields to match how you actually measure.</p>
+                </article>
+
+                <article class="feature">
+                    <div class="feature-icon feature-icon--orange"><i class="fas fa-cart-shopping"></i></div>
+                    <h3>Order tracking</h3>
+                    <p>Track price, advance payment, status, and delivery date. Filter by status or due date at a glance.</p>
+                </article>
+
+                <article class="feature">
+                    <div class="feature-icon feature-icon--blue"><i class="fas fa-print"></i></div>
+                    <h3>Receipt printing</h3>
+                    <p>Print directly to Bluetooth thermal printers on Android &amp; iOS, or to network ESC/POS printers on Windows.</p>
+                </article>
+
+                <article class="feature">
+                    <div class="feature-icon feature-icon--purple"><i class="fas fa-cloud-arrow-up"></i></div>
+                    <h3>Cloud sync</h3>
+                    <p>Your data is encrypted at rest and synced via Firebase across all your devices. Sign in once, work everywhere.</p>
+                </article>
+
+                <article class="feature">
+                    <div class="feature-icon feature-icon--green"><i class="fas fa-wifi"></i></div>
+                    <h3>Works offline</h3>
+                    <p>Hive-powered local storage. Take measurements and create orders even without internet — they sync as soon as you're back online.</p>
+                </article>
+
+                <article class="feature">
+                    <div class="feature-icon feature-icon--orange"><i class="fas fa-language"></i></div>
+                    <h3>Pashto, Dari &amp; English</h3>
+                    <p>Full RTL support with Noto Naskh Arabic fonts. Switch languages from settings in one tap.</p>
+                </article>
+
+                <article class="feature">
+                    <div class="feature-icon feature-icon--blue"><i class="fas fa-shield-halved"></i></div>
+                    <h3>Secure by default</h3>
+                    <p>Encrypted local storage for credentials, rate-limited login, email verification, and Google sign-in on supported platforms.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== Screens ==================== -->
+    <section class="section section--alt" id="screens">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">A look inside</span>
+                <h2>Designed for daily use behind the counter.</h2>
+                <p class="muted">Clean, fast, and finger-friendly on a phone — comfortable in a window on a desktop.</p>
+            </div>
+
+            <div class="phones">
+                <div class="phone-frame phone-frame--sm">
+                    <div class="phone-notch"></div>
+                    <div class="phone-screen phone-screen--auth">
+                        <div class="auth-mock">
+                            <div class="auth-logo"><i class="fas fa-scissors"></i></div>
+                            <div class="auth-title">Khayat</div>
+                            <div class="auth-sub">Tailor System</div>
+                            <div class="auth-input"><i class="fas fa-envelope"></i><span>Email address</span></div>
+                            <div class="auth-input"><i class="fas fa-lock"></i><span>Password</span></div>
+                            <div class="auth-btn">Login</div>
+                            <div class="auth-or">or</div>
+                            <div class="auth-google"><img src="assets/google_logo.png" alt="" /> <span>Sign in with Google</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="phone-frame phone-frame--sm">
+                    <div class="phone-notch"></div>
+                    <div class="phone-screen">
+                        <div class="mock-appbar"><i class="fas fa-arrow-left"></i><span>Customers</span><i class="fas fa-search"></i></div>
+                        <div class="list-row"><div class="avatar"><i class="fas fa-user"></i></div><div><div class="row-title">احمد ولی</div><div class="row-sub">+93 700 12 34 56</div></div></div>
+                        <div class="list-row"><div class="avatar avatar--g"><i class="fas fa-user"></i></div><div><div class="row-title">محمد یوسف</div><div class="row-sub">+93 744 22 33 44</div></div></div>
+                        <div class="list-row"><div class="avatar avatar--o"><i class="fas fa-user"></i></div><div><div class="row-title">عبدالله</div><div class="row-sub">+93 766 88 99 00</div></div></div>
+                        <div class="list-row"><div class="avatar avatar--b"><i class="fas fa-user"></i></div><div><div class="row-title">فردوس</div><div class="row-sub">+93 778 11 22 33</div></div></div>
+                        <div class="list-row"><div class="avatar avatar--p"><i class="fas fa-user"></i></div><div><div class="row-title">ولی خان</div><div class="row-sub">+93 770 55 66 77</div></div></div>
+                        <div class="fab"><i class="fas fa-plus"></i></div>
+                    </div>
+                </div>
+
+                <div class="phone-frame phone-frame--sm">
+                    <div class="phone-notch"></div>
+                    <div class="phone-screen">
+                        <div class="mock-appbar"><i class="fas fa-arrow-left"></i><span>Order #A412</span><i class="fas fa-print"></i></div>
+                        <div class="receipt">
+                            <div class="receipt-shop">Etimad Tailoring</div>
+                            <div class="receipt-line">Order: A412</div>
+                            <div class="receipt-line">Customer: احمد ولی</div>
+                            <div class="receipt-line">Type: Perahan Tunban</div>
+                            <div class="receipt-thin"></div>
+                            <div class="receipt-total">TOTAL: 1,200 AFN</div>
+                            <div class="receipt-line">Advance: 500 AFN</div>
+                            <div class="receipt-line"><b>Balance: 700 AFN</b></div>
+                            <div class="receipt-thin"></div>
+                            <div class="receipt-line">Delivery: 12/05/2026</div>
+                            <div class="receipt-status">Status: IN PROGRESS</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== Download ==================== -->
+    <section class="section" id="download">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">Get the app</span>
+                <h2>Download Khayat</h2>
+                <p class="muted">Free to install. Available on the platforms you already own.</p>
+            </div>
+
+            <div class="downloads">
+                <a class="download-card" href="https://play.google.com/store/apps/details?id=com.etimad.khayat_app" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-google-play download-icon"></i>
+                    <div>
+                        <div class="download-tier">Get it on</div>
+                        <div class="download-name">Google Play</div>
+                        <div class="download-meta">Android 6.0+</div>
+                    </div>
+                </a>
+
+                <a class="download-card" href="https://apps.apple.com/app/khayat-system/id123456789" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-app-store-ios download-icon"></i>
+                    <div>
+                        <div class="download-tier">Download on the</div>
+                        <div class="download-name">App Store</div>
+                        <div class="download-meta">iOS 13+</div>
+                    </div>
+                </a>
+
+                <a class="download-card" href="https://github.com/ahmadgul12/khayat_app/releases" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-windows download-icon"></i>
+                    <div>
+                        <div class="download-tier">Get it for</div>
+                        <div class="download-name">Windows 10 / 11</div>
+                        <div class="download-meta">Latest installer on GitHub Releases</div>
+                    </div>
+                </a>
+            </div>
+
+            <p class="downloads-note">
+                On Windows, follow the instructions in the GitHub release notes to install. We're
+                working on a signed installer — for now you may need to allow the installer in
+                Windows SmartScreen.
+            </p>
+        </div>
+    </section>
+
+    <!-- ==================== Languages ==================== -->
+    <section class="section section--alt" id="languages">
+        <div class="container languages-inner">
+            <div>
+                <span class="eyebrow">Built for the region</span>
+                <h2>Pashto, Dari, and English — first-class.</h2>
+                <p class="muted">
+                    Right-to-left layout, Noto Naskh Arabic typography, and translations for
+                    every screen. Switch languages from Settings, on the fly, without
+                    restarting the app.
+                </p>
+                <ul class="check-list">
+                    <li><i class="fas fa-check"></i> Full RTL screens</li>
+                    <li><i class="fas fa-check"></i> Translated forms, errors, and dialogs</li>
+                    <li><i class="fas fa-check"></i> Receipts print in your language</li>
+                </ul>
+            </div>
+            <div class="lang-cards">
+                <div class="lang-card">
+                    <div class="lang-script">پښتو</div>
+                    <div class="lang-name">Pashto</div>
+                </div>
+                <div class="lang-card">
+                    <div class="lang-script">دری</div>
+                    <div class="lang-name">Dari</div>
+                </div>
+                <div class="lang-card">
+                    <div class="lang-script">English</div>
+                    <div class="lang-name">English</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FAQ ==================== -->
+    <section class="section" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">FAQ</span>
+                <h2>Frequently asked questions.</h2>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Is the app free?</summary>
+                    <p>Yes — core features are free. Some advanced features are part of a Premium tier you can unlock from inside the app.</p>
+                </details>
+                <details>
+                    <summary>Does it work without internet?</summary>
+                    <p>Yes. Everything is stored locally first using Hive. Cloud sync runs in the background whenever you're online.</p>
+                </details>
+                <details>
+                    <summary>Which thermal printers are supported?</summary>
+                    <p>On Android &amp; iOS, any standard 58mm or 80mm Bluetooth ESC/POS printer. On Windows, any network thermal printer that listens on TCP port 9100 (or a custom port).</p>
+                </details>
+                <details>
+                    <summary>Will my data be safe if I switch phones?</summary>
+                    <p>Sign in with the same account on the new device — your customers, orders, and measurements sync down automatically.</p>
+                </details>
+                <details>
+                    <summary>Can I use Khayat on my shop computer?</summary>
+                    <p>Yes — install the Windows version. The phone-shaped layout keeps the UI familiar on desktop and you can use a network thermal printer.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== Contact ==================== -->
+    <section class="section section--alt" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">Help &amp; support</span>
+                <h2>Get in touch.</h2>
+                <p class="muted">We answer fastest on WhatsApp.</p>
+            </div>
+
+            <div class="contact-grid">
+                <a class="contact-card" href="https://wa.me/93749000421" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-whatsapp contact-icon contact-icon--green"></i>
+                    <div>
+                        <div class="contact-label">WhatsApp</div>
+                        <div class="contact-value">+93 749 000 421</div>
+                    </div>
+                </a>
+                <a class="contact-card" href="mailto:etimadsoftware@gmail.com?subject=Khayat%20App%20Support">
+                    <i class="fas fa-envelope contact-icon contact-icon--blue"></i>
+                    <div>
+                        <div class="contact-label">Email</div>
+                        <div class="contact-value">etimadsoftware@gmail.com</div>
+                    </div>
+                </a>
+                <a class="contact-card" href="https://github.com/ahmadgul12/khayat_app/issues" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-github contact-icon contact-icon--dark"></i>
+                    <div>
+                        <div class="contact-label">Report an issue</div>
+                        <div class="contact-value">github.com/ahmadgul12/khayat_app</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== Footer ==================== -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <img src="assets/icon.png" alt="" />
+                <div>
+                    <div class="footer-title">Khayat — Tailor Management System</div>
+                    <div class="footer-sub">Built by Etimad Software</div>
+                </div>
+            </div>
+            <div class="footer-links">
+                <a href="#features">Features</a>
+                <a href="#download">Download</a>
+                <a href="#contact">Contact</a>
+                <a href="https://github.com/ahmadgul12/khayat_app" target="_blank" rel="noopener">GitHub</a>
+            </div>
+            <div class="footer-copy">
+                © <span id="year"></span> Etimad Software. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

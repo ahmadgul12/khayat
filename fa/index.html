@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>خیاط — سیستم مدیریت خیاطی برای اندروید، iOS و ویندوز</title>
+    <meta name="description" content="خیاط یک اپلیکیشن ساده و آفلاین-اول برای مدیریت مشتریان، اندازه‌گیری‌ها، سفارش‌ها و چاپ رسید است. در دسترس برای اندروید، iOS و ویندوز. پشتیبانی از پشتو، دری و انگلیسی." />
+    <meta name="theme-color" content="#6366f1" />
+
+    <meta property="og:title" content="خیاط — سیستم مدیریت خیاطی" />
+    <meta property="og:description" content="مشتریان، اندازه‌گیری‌ها، سفارش‌ها و رسیدها — همه در یک جا. برای اندروید، iOS و ویندوز." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="../assets/icon.png" />
+
+    <link rel="icon" type="image/png" href="../assets/icon.png" />
+    <link rel="apple-touch-icon" href="../assets/icon.png" />
+
+    <link rel="alternate" hreflang="en" href="../" />
+    <link rel="alternate" hreflang="ps" href="../ps/" />
+    <link rel="alternate" hreflang="fa" href="./" />
+    <link rel="alternate" hreflang="x-default" href="../" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a class="brand" href="#top">
+                <img src="../assets/icon.png" alt="نشان خیاط" class="brand-logo" />
+                <span class="brand-name">خیاط</span>
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#features">ویژگی‌ها</a>
+                <a href="#screens">صفحه‌ها</a>
+                <a href="#download">دانلود</a>
+                <a href="#languages">زبان‌ها</a>
+                <a href="#contact">تماس</a>
+                <span class="lang-switch">
+                    <a href="../">EN</a>
+                    <a href="../ps/" class="lang-script">پښتو</a>
+                    <a href="./" class="active lang-script">دری</a>
+                </span>
+            </nav>
+            <button class="nav-toggle" id="navToggle" aria-label="منو">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="top">
+        <div class="container hero-inner">
+            <div class="hero-copy">
+                <span class="eyebrow">برای خیاطان • For tailors</span>
+                <h1>سیستم کامل <span class="accent">مدیریت خیاطی</span>.</h1>
+                <p class="lead">
+                    مشتریان را مدیریت کنید، اندازه بگیرید، سفارش‌ها را پیگیری کنید و رسیدها را
+                    چاپ کنید — همه در یک جا. آفلاین کار می‌کند، با کلاود همگام می‌شود، و هم در
+                    موبایل جیب شما و هم در کمپیوتر دکان شما اجرا می‌شود.
+                </p>
+                <div class="cta-row">
+                    <a class="btn btn-primary" href="#download">
+                        <i class="fas fa-download"></i> دانلود
+                    </a>
+                    <a class="btn btn-ghost" href="#features">
+                        دیدن ویژگی‌ها <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+                <ul class="hero-highlights">
+                    <li><i class="fas fa-circle-check"></i> آفلاین-اول</li>
+                    <li><i class="fas fa-circle-check"></i> همگام‌سازی کلاود</li>
+                    <li><i class="fas fa-circle-check"></i> ۳ زبان</li>
+                    <li><i class="fas fa-circle-check"></i> چاپ رسید</li>
+                </ul>
+            </div>
+
+            <div class="hero-art" aria-hidden="true">
+                <div class="phone-frame">
+                    <div class="phone-notch"></div>
+                    <div class="phone-screen">
+                        <div class="mock-appbar">
+                            <i class="fas fa-bars"></i>
+                            <span>خیاط</span>
+                            <i class="fas fa-bell"></i>
+                        </div>
+                        <div class="mock-greeting">
+                            <div class="mock-avatar"><i class="fas fa-scissors"></i></div>
+                            <div>
+                                <div class="mock-hello">خوش آمدید</div>
+                                <div class="mock-shop">خیاطی اعتماد</div>
+                            </div>
+                        </div>
+                        <div class="mock-stats">
+                            <div class="mock-stat mock-stat--purple">
+                                <div class="mock-stat-num">۱۲۸</div>
+                                <div class="mock-stat-label">مشتریان</div>
+                            </div>
+                            <div class="mock-stat mock-stat--green">
+                                <div class="mock-stat-num">۴۲</div>
+                                <div class="mock-stat-label">سفارش‌های فعال</div>
+                            </div>
+                        </div>
+                        <div class="mock-section-title">عملیات سریع</div>
+                        <div class="mock-grid">
+                            <div class="mock-tile mock-tile--p"><i class="fas fa-user-plus"></i><span>مشتری جدید</span></div>
+                            <div class="mock-tile mock-tile--g"><i class="fas fa-ruler-combined"></i><span>اندازه‌ها</span></div>
+                            <div class="mock-tile mock-tile--o"><i class="fas fa-cart-plus"></i><span>سفارش جدید</span></div>
+                            <div class="mock-tile mock-tile--b"><i class="fas fa-print"></i><span>چاپ رسید</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">ویژگی‌ها</span>
+                <h2>هر چه دکان خیاطی شما نیاز دارد.</h2>
+                <p class="muted">
+                    به‌طور خاص برای خیاطان ساخته شده — نه یک ابزار عمومی صدور صورت‌حساب.
+                    از اولین اندازه‌گیری تا رسید چاپ‌شده، کل روند کاری اینجا است.
+                </p>
+            </div>
+
+            <div class="feature-grid">
+                <article class="feature">
+                    <div class="feature-icon feature-icon--purple"><i class="fas fa-users"></i></div>
+                    <h3>پروفایل مشتریان</h3>
+                    <p>برای هر مشتری نام، شماره تلفن و عکس ذخیره کنید. به‌سرعت جستجو کنید و برای سفارش‌های تکراری از پروفایل دوباره استفاده کنید.</p>
+                </article>
+
+                <article class="feature">
+                    <div class="feature-icon feature-icon--green"><i class="fas fa-ruler-combined"></i></div>
+                    <h3>اندازه‌گیری</h3>
+                    <p>قد، لمن، پرتوگ، پاچه، یخن، کمر و موارد دیگر را ثبت کنید. ترتیب فیلدها را مطابق با سبک واقعی اندازه‌گیری خود تنظیم کنید.</p>
+                </article>
+
+                <article class="feature">
+                    <div class="feature-icon feature-icon--orange"><i class="fas fa-cart-shopping"></i></div>
+                    <h3>پیگیری سفارش</h3>
+                    <p>قیمت، پیش‌پرداخت، وضعیت و تاریخ تحویل را پیگیری کنید. بر اساس وضعیت یا تاریخ سررسید با یک نگاه فیلتر کنید.</p>
+                </article>
+
+                <article class="feature">
+                    <div class="feature-icon feature-icon--blue"><i class="fas fa-print"></i></div>
+                    <h3>چاپ رسید</h3>
+                    <p>مستقیم به چاپگرهای حرارتی بلوتوث در اندروید و iOS، یا به چاپگرهای شبکه‌ای ESC/POS در ویندوز چاپ کنید.</p>
+                </article>
+
+                <article class="feature">
+                    <div class="feature-icon feature-icon--purple"><i class="fas fa-cloud-arrow-up"></i></div>
+                    <h3>همگام‌سازی کلاود</h3>
+                    <p>اطلاعات شما در حالت ذخیره رمزگذاری می‌شود و از طریق Firebase در همه دستگاه‌های شما همگام می‌شود. یک‌بار وارد شوید، همه‌جا کار کنید.</p>
+                </article>
+
+                <article class="feature">
+                    <div class="feature-icon feature-icon--green"><i class="fas fa-wifi"></i></div>
+                    <h3>آفلاین کار می‌کند</h3>
+                    <p>ذخیره‌سازی محلی Hive. حتی بدون اینترنت اندازه بگیرید و سفارش بسازید — به‌محض اتصال مجدد همگام می‌شوند.</p>
+                </article>
+
+                <article class="feature">
+                    <div class="feature-icon feature-icon--orange"><i class="fas fa-language"></i></div>
+                    <h3>پشتو، دری و انگلیسی</h3>
+                    <p>پشتیبانی کامل RTL با فونت Noto Naskh Arabic. زبان را با یک کلیک از تنظیمات تغییر دهید.</p>
+                </article>
+
+                <article class="feature">
+                    <div class="feature-icon feature-icon--blue"><i class="fas fa-shield-halved"></i></div>
+                    <h3>به‌صورت پیش‌فرض امن</h3>
+                    <p>ذخیره‌سازی محلی رمزگذاری‌شده برای اعتبارها، محدودسازی نرخ ورود، تأیید ایمیل و ورود گوگل برای پلتفرم‌های پشتیبانی‌شده.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screens -->
+    <section class="section section--alt" id="screens">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">یک نگاه به داخل</span>
+                <h2>طراحی‌شده برای استفاده روزانه پشت پیشخوان.</h2>
+                <p class="muted">تمیز، سریع و دوست‌دار انگشت در موبایل — راحت در یک پنجره روی دسکتاپ.</p>
+            </div>
+
+            <div class="phones">
+                <div class="phone-frame phone-frame--sm">
+                    <div class="phone-notch"></div>
+                    <div class="phone-screen phone-screen--auth">
+                        <div class="auth-mock">
+                            <div class="auth-logo"><i class="fas fa-scissors"></i></div>
+                            <div class="auth-title">خیاط</div>
+                            <div class="auth-sub">سیستم خیاطی</div>
+                            <div class="auth-input"><i class="fas fa-envelope"></i><span>آدرس ایمیل</span></div>
+                            <div class="auth-input"><i class="fas fa-lock"></i><span>رمز عبور</span></div>
+                            <div class="auth-btn">ورود</div>
+                            <div class="auth-or">یا</div>
+                            <div class="auth-google"><img src="../assets/google_logo.png" alt="" /> <span>ورود با گوگل</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="phone-frame phone-frame--sm">
+                    <div class="phone-notch"></div>
+                    <div class="phone-screen">
+                        <div class="mock-appbar"><i class="fas fa-arrow-right"></i><span>مشتریان</span><i class="fas fa-search"></i></div>
+                        <div class="list-row"><div class="avatar"><i class="fas fa-user"></i></div><div><div class="row-title">احمد ولی</div><div class="row-sub">+93 700 12 34 56</div></div></div>
+                        <div class="list-row"><div class="avatar avatar--g"><i class="fas fa-user"></i></div><div><div class="row-title">محمد یوسف</div><div class="row-sub">+93 744 22 33 44</div></div></div>
+                        <div class="list-row"><div class="avatar avatar--o"><i class="fas fa-user"></i></div><div><div class="row-title">عبدالله</div><div class="row-sub">+93 766 88 99 00</div></div></div>
+                        <div class="list-row"><div class="avatar avatar--b"><i class="fas fa-user"></i></div><div><div class="row-title">فردوس</div><div class="row-sub">+93 778 11 22 33</div></div></div>
+                        <div class="list-row"><div class="avatar avatar--p"><i class="fas fa-user"></i></div><div><div class="row-title">ولی خان</div><div class="row-sub">+93 770 55 66 77</div></div></div>
+                        <div class="fab"><i class="fas fa-plus"></i></div>
+                    </div>
+                </div>
+
+                <div class="phone-frame phone-frame--sm">
+                    <div class="phone-notch"></div>
+                    <div class="phone-screen">
+                        <div class="mock-appbar"><i class="fas fa-arrow-right"></i><span>سفارش #A412</span><i class="fas fa-print"></i></div>
+                        <div class="receipt">
+                            <div class="receipt-shop">خیاطی اعتماد</div>
+                            <div class="receipt-line">Order: A412</div>
+                            <div class="receipt-line">Customer: احمد ولی</div>
+                            <div class="receipt-line">Type: Perahan Tunban</div>
+                            <div class="receipt-thin"></div>
+                            <div class="receipt-total">TOTAL: 1,200 AFN</div>
+                            <div class="receipt-line">Advance: 500 AFN</div>
+                            <div class="receipt-line"><b>Balance: 700 AFN</b></div>
+                            <div class="receipt-thin"></div>
+                            <div class="receipt-line">Delivery: 12/05/2026</div>
+                            <div class="receipt-status">Status: IN PROGRESS</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download -->
+    <section class="section" id="download">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">اپ را بگیرید</span>
+                <h2>دانلود خیاط</h2>
+                <p class="muted">نصب رایگان. در پلتفرم‌هایی که از قبل دارید در دسترس است.</p>
+            </div>
+
+            <div class="downloads">
+                <a class="download-card" href="https://play.google.com/store/apps/details?id=com.etimad.khayat_app" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-google-play download-icon"></i>
+                    <div>
+                        <div class="download-tier">دانلود از</div>
+                        <div class="download-name">Google Play</div>
+                        <div class="download-meta">اندروید ۶.۰+</div>
+                    </div>
+                </a>
+
+                <a class="download-card" href="https://apps.apple.com/app/khayat-system/id123456789" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-app-store-ios download-icon"></i>
+                    <div>
+                        <div class="download-tier">دانلود از</div>
+                        <div class="download-name">App Store</div>
+                        <div class="download-meta">iOS ۱۳+</div>
+                    </div>
+                </a>
+
+                <a class="download-card" href="https://github.com/ahmadgul12/khayat_app/releases" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-windows download-icon"></i>
+                    <div>
+                        <div class="download-tier">دانلود برای</div>
+                        <div class="download-name">ویندوز ۱۰ / ۱۱</div>
+                        <div class="download-meta">آخرین نصب‌کننده در GitHub Releases</div>
+                    </div>
+                </a>
+            </div>
+
+            <p class="downloads-note">
+                در ویندوز، دستورالعمل‌های موجود در یادداشت‌های انتشار را دنبال کنید. ما در حال
+                کار روی نصب‌کننده امضاشده هستیم — تا آن زمان ممکن است نیاز باشد به نصب‌کننده
+                در Windows SmartScreen اجازه دهید.
+            </p>
+        </div>
+    </section>
+
+    <!-- Languages -->
+    <section class="section section--alt" id="languages">
+        <div class="container languages-inner">
+            <div>
+                <span class="eyebrow">برای منطقه ساخته شده</span>
+                <h2>پشتو، دری و انگلیسی — درجه‌یک.</h2>
+                <p class="muted">
+                    چیدمان راست‌به‌چپ، تایپوگرافی Noto Naskh Arabic، و ترجمه برای هر صفحه.
+                    زبان را از تنظیمات و در لحظه عوض کنید — بدون نیاز به راه‌اندازی مجدد اپ.
+                </p>
+                <ul class="check-list">
+                    <li><i class="fas fa-check"></i> صفحه‌های کامل RTL</li>
+                    <li><i class="fas fa-check"></i> فرم‌ها، خطاها و دیالوگ‌های ترجمه‌شده</li>
+                    <li><i class="fas fa-check"></i> رسیدها به زبان شما چاپ می‌شوند</li>
+                </ul>
+            </div>
+            <div class="lang-cards">
+                <div class="lang-card">
+                    <div class="lang-script">پښتو</div>
+                    <div class="lang-name">پشتو</div>
+                </div>
+                <div class="lang-card">
+                    <div class="lang-script">دری</div>
+                    <div class="lang-name">دری</div>
+                </div>
+                <div class="lang-card">
+                    <div class="lang-script">English</div>
+                    <div class="lang-name">انگلیسی</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">پرسش‌های متداول</span>
+                <h2>سؤال‌های پرتکرار.</h2>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>اپ رایگان است؟</summary>
+                    <p>بلی — ویژگی‌های اصلی رایگان هستند. برخی ویژگی‌های پیشرفته بخشی از Premium هستند که می‌توانید از داخل اپ آن را فعال کنید.</p>
+                </details>
+                <details>
+                    <summary>بدون اینترنت کار می‌کند؟</summary>
+                    <p>بله. همه‌چیز ابتدا با Hive به‌صورت محلی ذخیره می‌شود. همگام‌سازی با کلاود در پس‌زمینه و هرگاه آنلاین باشید اجرا می‌شود.</p>
+                </details>
+                <details>
+                    <summary>کدام چاپگرهای حرارتی پشتیبانی می‌شوند؟</summary>
+                    <p>در اندروید و iOS، هر چاپگر حرارتی استاندارد ۵۸mm یا ۸۰mm با بلوتوث ESC/POS. در ویندوز، هر چاپگر شبکه‌ای حرارتی که روی پورت TCP ۹۱۰۰ (یا یک پورت دلخواه) شنود می‌کند.</p>
+                </details>
+                <details>
+                    <summary>اگر موبایلم را عوض کنم، اطلاعاتم امن است؟</summary>
+                    <p>با همان حساب در دستگاه جدید وارد شوید — مشتریان، سفارش‌ها و اندازه‌گیری‌های شما به‌طور خودکار همگام می‌شوند.</p>
+                </details>
+                <details>
+                    <summary>آیا می‌توانم خیاط را روی کمپیوتر دکانم استفاده کنم؟</summary>
+                    <p>بله — نسخه ویندوز را نصب کنید. چیدمان موبایلی، رابط را در دسکتاپ آشنا نگه می‌دارد و می‌توانید از یک چاپگر حرارتی شبکه‌ای استفاده کنید.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--alt" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">کمک و پشتیبانی</span>
+                <h2>با ما در تماس شوید.</h2>
+                <p class="muted">سریع‌ترین پاسخ را در WhatsApp می‌دهیم.</p>
+            </div>
+
+            <div class="contact-grid">
+                <a class="contact-card" href="https://wa.me/93749000421" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-whatsapp contact-icon contact-icon--green"></i>
+                    <div>
+                        <div class="contact-label">واتس‌اپ</div>
+                        <div class="contact-value">+93 749 000 421</div>
+                    </div>
+                </a>
+                <a class="contact-card" href="mailto:etimadsoftware@gmail.com?subject=Khayat%20App%20Support">
+                    <i class="fas fa-envelope contact-icon contact-icon--blue"></i>
+                    <div>
+                        <div class="contact-label">ایمیل</div>
+                        <div class="contact-value">etimadsoftware@gmail.com</div>
+                    </div>
+                </a>
+                <a class="contact-card" href="https://github.com/ahmadgul12/khayat_app/issues" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-github contact-icon contact-icon--dark"></i>
+                    <div>
+                        <div class="contact-label">گزارش مشکل</div>
+                        <div class="contact-value">github.com/ahmadgul12/khayat_app</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <img src="../assets/icon.png" alt="" />
+                <div>
+                    <div class="footer-title">خیاط — سیستم مدیریت خیاطی</div>
+                    <div class="footer-sub">ساخته‌شده توسط نرم‌افزار اعتماد</div>
+                </div>
+            </div>
+            <div class="footer-links">
+                <a href="#features">ویژگی‌ها</a>
+                <a href="#download">دانلود</a>
+                <a href="#contact">تماس</a>
+                <a href="https://github.com/ahmadgul12/khayat_app" target="_blank" rel="noopener">GitHub</a>
+            </div>
+            <div class="footer-copy">
+                © <span id="year"></span> نرم‌افزار اعتماد. تمامی حقوق محفوظ است.
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
