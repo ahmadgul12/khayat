@@ -291,11 +291,149 @@ h3 { font-size: 1.15rem; font-weight: 600; }
     transition: transform 0.12s ease, box-shadow 0.12s ease;
 }
 .download-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); text-decoration: none; }
+.download-card--featured {
+    position: relative;
+    background: linear-gradient(135deg, #1f2937, var(--primary-dark));
+    box-shadow: 0 16px 36px rgba(79, 70, 229, 0.25);
+}
+.download-badge {
+    position: absolute;
+    top: -10px;
+    right: 14px;
+    background: var(--orange);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 4px 10px;
+    border-radius: 999px;
+    box-shadow: 0 4px 12px rgba(245, 158, 11, 0.4);
+}
 .download-icon { font-size: 32px; }
 .download-tier { font-size: 11px; opacity: 0.7; line-height: 1; margin-bottom: 2px; }
 .download-name { font-size: 1.15rem; font-weight: 700; line-height: 1.1; }
 .download-meta { font-size: 12px; opacity: 0.7; margin-top: 4px; }
 .downloads-note { text-align: center; color: var(--gray-500); font-size: 0.9rem; margin-top: 24px; max-width: 680px; margin-left: auto; margin-right: auto; }
+.downloads-note code { background: var(--gray-100); padding: 2px 6px; border-radius: 4px; font-size: 0.85em; color: var(--gray-800); }
+
+/* ==================== Desktop callout ==================== */
+.desktop-callout {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 48px;
+    align-items: center;
+    background: linear-gradient(135deg, #ffffff, #f1f5f9);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius-xl);
+    padding: 48px;
+    box-shadow: var(--shadow-md);
+}
+.desktop-callout .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--primary-bg);
+    color: var(--primary-dark);
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 12px;
+}
+.desktop-callout h2 { font-size: 2rem; line-height: 1.2; margin: 16px 0 12px; }
+.desktop-callout .check-list { margin-top: 18px; }
+.desktop-callout kbd {
+    background: var(--gray-100);
+    border: 1px solid var(--gray-300);
+    border-bottom-width: 2px;
+    border-radius: 4px;
+    padding: 1px 6px;
+    font-size: 0.8em;
+    font-family: 'Inter', system-ui, monospace;
+    color: var(--gray-800);
+}
+.desktop-mock {
+    background: var(--gray-900);
+    border-radius: var(--radius-lg);
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.25);
+    overflow: hidden;
+    aspect-ratio: 16 / 10;
+    display: flex;
+    flex-direction: column;
+}
+.desktop-mock-bar {
+    background: #0f172a;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 14px;
+}
+.desktop-mock-bar span {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #475569;
+}
+.desktop-mock-bar span:nth-child(1) { background: #ef4444; }
+.desktop-mock-bar span:nth-child(2) { background: #f59e0b; }
+.desktop-mock-bar span:nth-child(3) { background: #10b981; }
+.desktop-mock-body {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 56px 1fr 1.4fr;
+    background: #f8fafc;
+}
+.desktop-mock-rail {
+    background: #fff;
+    border-right: 1px solid var(--gray-200);
+    padding: 16px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+    font-size: 18px;
+    color: var(--gray-400);
+}
+.desktop-mock-rail i:first-child { color: var(--primary); }
+.desktop-mock-list {
+    padding: 16px;
+    background: #fff;
+    border-right: 1px solid var(--gray-200);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.desktop-mock-row {
+    background: var(--gray-50);
+    border-radius: 8px;
+    padding: 10px 12px;
+    color: var(--gray-700);
+    font-size: 12px;
+    font-weight: 500;
+}
+.desktop-mock-row--active { background: var(--primary-bg); color: var(--primary-dark); }
+.desktop-mock-detail { padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+.desktop-mock-detail .desktop-mock-field {
+    background: #fff;
+    border: 1px solid var(--gray-200);
+    border-radius: 6px;
+    height: 28px;
+}
+.desktop-mock-detail .desktop-mock-field--wide { height: 56px; }
+.desktop-mock-detail .desktop-mock-cta {
+    background: var(--primary);
+    color: #fff;
+    text-align: center;
+    padding: 8px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: auto;
+}
+@media (max-width: 900px) {
+    .desktop-callout { grid-template-columns: 1fr; padding: 32px; }
+    .desktop-mock { aspect-ratio: 16 / 11; }
+}
 
 /* ==================== Languages ==================== */
 .languages-inner { display: grid; grid-template-columns: 1.2fr 1fr; gap: 60px; align-items: center; }

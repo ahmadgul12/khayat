@@ -37,6 +37,7 @@
             <nav class="nav-links" id="navLinks">
                 <a href="#features">ویژگی‌ها</a>
                 <a href="#screens">صفحه‌ها</a>
+                <a href="#desktop">دسکتاپ</a>
                 <a href="#download">دانلود</a>
                 <a href="#languages">زبان‌ها</a>
                 <a href="#contact">تماس</a>
@@ -152,7 +153,7 @@
                 <article class="feature">
                     <div class="feature-icon feature-icon--blue"><i class="fas fa-print"></i></div>
                     <h3>چاپ رسید</h3>
-                    <p>مستقیم به چاپگرهای حرارتی بلوتوث در اندروید و iOS، یا به چاپگرهای شبکه‌ای ESC/POS در ویندوز چاپ کنید.</p>
+                    <p>مستقیم به چاپگر حرارتی بلوتوث در اندروید و iOS چاپ کنید، یا در ویندوز از طریق پنجره چاپ سیستم به هر چاپگر نصب‌شده‌ای.</p>
                 </article>
 
                 <article class="feature">
@@ -244,6 +245,67 @@
         </div>
     </section>
 
+    <!-- Desktop callout -->
+    <section class="section section--alt" id="desktop">
+        <div class="container">
+            <div class="desktop-callout">
+                <div>
+                    <span class="eyebrow"><i class="fa-brands fa-windows"></i> اکنون در ویندوز</span>
+                    <h2>یک اپ دسکتاپ واقعی — نه UI موبایل روی صفحه بزرگ‌تر.</h2>
+                    <p class="muted">
+                        نسخه ویندوز خود را برای موس و کیبورد بازآرایی می‌کند. همان داده‌ها،
+                        همان حساب، همان پشتو / دری / انگلیسی &mdash; برای پشت‌ پیشخوان دکان
+                        طراحی مجدد شده.
+                    </p>
+                    <ul class="check-list">
+                        <li><i class="fas fa-check"></i> نوار کناری: خانه، مشتریان، سفارش‌ها، تنظیمات</li>
+                        <li><i class="fas fa-check"></i> نمای لیست&ndash;جزئیات: لیست در سمت چپ، فرم ویرایش در سمت راست</li>
+                        <li><i class="fas fa-check"></i> پنجره چاپ بومی ویندوز &mdash; با هر چاپگری کار می‌کند</li>
+                        <li><i class="fas fa-check"></i> منوهای راست‌کلیک روی ردیف‌ها</li>
+                        <li><i class="fas fa-check"></i> میان‌برها: <kbd>Ctrl</kbd>+<kbd>N</kbd> جدید، <kbd>Esc</kbd> بستن، <kbd>Ctrl</kbd>+<kbd>1</kbd>..<kbd>4</kbd> تغییر تب</li>
+                        <li><i class="fas fa-check"></i> پنجره اندازه و موقعیت خود را بین اجراها به یاد می‌سپارد</li>
+                    </ul>
+                    <div class="cta-row" style="margin-top: 24px;">
+                        <a class="btn btn-primary" href="#download">
+                            <i class="fa-brands fa-windows"></i> دانلود برای ویندوز
+                        </a>
+                    </div>
+                </div>
+
+                <!-- TODO: replace this CSS mockup with a real screenshot of the
+                     desktop app once one is available, e.g.:
+                     <img src="../assets/desktop-screenshot.png" alt="..." class="desktop-shot" /> -->
+                <div class="desktop-mock" aria-hidden="true">
+                    <div class="desktop-mock-bar">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <div class="desktop-mock-body">
+                        <div class="desktop-mock-rail">
+                            <i class="fas fa-home"></i>
+                            <i class="fas fa-users"></i>
+                            <i class="fas fa-receipt"></i>
+                            <i class="fas fa-gear"></i>
+                        </div>
+                        <div class="desktop-mock-list">
+                            <div class="desktop-mock-row">احمد ولی</div>
+                            <div class="desktop-mock-row desktop-mock-row--active">محمد یوسف</div>
+                            <div class="desktop-mock-row">عبدالله</div>
+                            <div class="desktop-mock-row">فردوس</div>
+                            <div class="desktop-mock-row">ولی خان</div>
+                        </div>
+                        <div class="desktop-mock-detail">
+                            <div class="desktop-mock-field"></div>
+                            <div class="desktop-mock-field"></div>
+                            <div class="desktop-mock-field desktop-mock-field--wide"></div>
+                            <div class="desktop-mock-field"></div>
+                            <div class="desktop-mock-cta">ذخیره مشتری</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Download -->
     <section class="section" id="download">
         <div class="container">
@@ -272,20 +334,24 @@
                     </div>
                 </a>
 
-                <a class="download-card" href="https://github.com/ahmadgul12/khayat_app/releases" target="_blank" rel="noopener">
+                <a class="download-card download-card--featured" href="../downloads/KhayatAppSetup.exe" download>
+                    <span class="download-badge">جدید</span>
                     <i class="fa-brands fa-windows download-icon"></i>
                     <div>
                         <div class="download-tier">دانلود برای</div>
                         <div class="download-name">ویندوز ۱۰ / ۱۱</div>
-                        <div class="download-meta">آخرین نصب‌کننده در GitHub Releases</div>
+                        <div class="download-meta">دانلود مستقیم &middot; <code>KhayatAppSetup.exe</code></div>
                     </div>
                 </a>
             </div>
 
             <p class="downloads-note">
-                در ویندوز، دستورالعمل‌های موجود در یادداشت‌های انتشار را دنبال کنید. ما در حال
-                کار روی نصب‌کننده امضاشده هستیم — تا آن زمان ممکن است نیاز باشد به نصب‌کننده
-                در Windows SmartScreen اجازه دهید.
+                کاربران ویندوز: کلیک روی دکمه بالا <code>KhayatAppSetup.exe</code> را به‌طور
+                مستقیم دانلود می‌کند. برای نصب خیاط آن را اجرا کنید. اگر Windows SmartScreen
+                درباره ناشر ناشناخته هشدار داد، روی <strong>More info → Run anyway</strong>
+                کلیک کنید — نصب‌کننده هنوز امضا نشده، اما سورس آن در
+                <a href="https://github.com/ahmadgul12/khayat_app" target="_blank" rel="noopener">GitHub</a>
+                عمومی است.
             </p>
         </div>
     </section>
@@ -341,16 +407,20 @@
                     <p>بله. همه‌چیز ابتدا با Hive به‌صورت محلی ذخیره می‌شود. همگام‌سازی با کلاود در پس‌زمینه و هرگاه آنلاین باشید اجرا می‌شود.</p>
                 </details>
                 <details>
-                    <summary>کدام چاپگرهای حرارتی پشتیبانی می‌شوند؟</summary>
-                    <p>در اندروید و iOS، هر چاپگر حرارتی استاندارد ۵۸mm یا ۸۰mm با بلوتوث ESC/POS. در ویندوز، هر چاپگر شبکه‌ای حرارتی که روی پورت TCP ۹۱۰۰ (یا یک پورت دلخواه) شنود می‌کند.</p>
+                    <summary>کدام چاپگرها پشتیبانی می‌شوند؟</summary>
+                    <p>در اندروید و iOS، هر چاپگر حرارتی استاندارد ۵۸mm یا ۸۰mm با بلوتوث ESC/POS. در ویندوز، <strong>هر چاپگری که ویندوز آن را می‌بیند</strong> — لیزری، جوهرافشان، USB یا حرارتی شبکه‌ای، حتی &laquo;Microsoft Print to PDF&raquo; — از طریق پنجره چاپ استاندارد سیستم.</p>
                 </details>
                 <details>
-                    <summary>اگر موبایلم را عوض کنم، اطلاعاتم امن است؟</summary>
-                    <p>با همان حساب در دستگاه جدید وارد شوید — مشتریان، سفارش‌ها و اندازه‌گیری‌های شما به‌طور خودکار همگام می‌شوند.</p>
+                    <summary>اگر موبایل یا کمپیوترم را عوض کنم، اطلاعاتم امن است؟</summary>
+                    <p>با همان حساب در دستگاه جدید وارد شوید — مشتریان، سفارش‌ها و اندازه‌گیری‌های شما به‌طور خودکار همگام می‌شوند. داده‌های شما در اندروید، iOS و اپ دسکتاپ ویندوز یکسان است.</p>
                 </details>
                 <details>
                     <summary>آیا می‌توانم خیاط را روی کمپیوتر دکانم استفاده کنم؟</summary>
-                    <p>بله — نسخه ویندوز را نصب کنید. چیدمان موبایلی، رابط را در دسکتاپ آشنا نگه می‌دارد و می‌توانید از یک چاپگر حرارتی شبکه‌ای استفاده کنید.</p>
+                    <p>بله — اپ دسکتاپ ویندوز را نصب کنید. این فقط UI موبایل روی صفحه بزرگ‌تر نیست: یک نوار کناری برای بخش‌های اصلی، نمای لیست&nbsp;+&nbsp;جزئیات در صفحه مشتریان و سفارش‌ها برای ویرایش بدون از دست دادن جای خود در لیست، منوهای راست‌کلیک، و میان‌برهای کیبورد (<kbd>Ctrl</kbd>+<kbd>N</kbd> برای جدید، <kbd>Esc</kbd> برای بستن، <kbd>Ctrl</kbd>+<kbd>1</kbd>..<kbd>4</kbd> برای جابه‌جایی بین تب‌ها).</p>
+                </details>
+                <details>
+                    <summary>آیا برای نسخه ویندوز به چاپگر حرارتی نیاز دارم؟</summary>
+                    <p>خیر. اپ ویندوز از طریق پنجره چاپ سیستم چاپ می‌کند، بنابراین هر چاپگری که کامپیوتر شما قبلاً برای استفاده تنظیم کرده است کار می‌کند. یک چاپگر رسید حرارتی هنوز هم بهترین تجربه است، اما لیزری یا جوهرافشان معمولی روی کاغذ Letter یا A4 به‌خوبی کار می‌کند.</p>
                 </details>
             </div>
         </div>

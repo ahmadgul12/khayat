@@ -38,6 +38,7 @@
             <nav class="nav-links" id="navLinks">
                 <a href="#features">Features</a>
                 <a href="#screens">Screens</a>
+                <a href="#desktop">Desktop</a>
                 <a href="#download">Download</a>
                 <a href="#languages">Languages</a>
                 <a href="#contact">Contact</a>
@@ -153,7 +154,7 @@
                 <article class="feature">
                     <div class="feature-icon feature-icon--blue"><i class="fas fa-print"></i></div>
                     <h3>Receipt printing</h3>
-                    <p>Print directly to Bluetooth thermal printers on Android &amp; iOS, or to network ESC/POS printers on Windows.</p>
+                    <p>Print to a Bluetooth thermal printer on Android &amp; iOS, or to any installed printer on Windows via the system print dialog.</p>
                 </article>
 
                 <article class="feature">
@@ -245,6 +246,67 @@
         </div>
     </section>
 
+    <!-- ==================== Desktop callout ==================== -->
+    <section class="section section--alt" id="desktop">
+        <div class="container">
+            <div class="desktop-callout">
+                <div>
+                    <span class="eyebrow"><i class="fa-brands fa-windows"></i> Now on Windows</span>
+                    <h2>A real desktop app — not just the phone UI on a bigger screen.</h2>
+                    <p class="muted">
+                        The Windows build rearranges itself for a mouse and keyboard. Same data,
+                        same account, same Pashto / Dari / English &mdash; redesigned for the
+                        shop counter.
+                    </p>
+                    <ul class="check-list">
+                        <li><i class="fas fa-check"></i> Sidebar navigation: Home, Customers, Orders, Settings</li>
+                        <li><i class="fas fa-check"></i> Master&ndash;detail view: list on the left, edit form on the right</li>
+                        <li><i class="fas fa-check"></i> Native Windows print dialog &mdash; works with any printer</li>
+                        <li><i class="fas fa-check"></i> Right-click context menus on rows</li>
+                        <li><i class="fas fa-check"></i> Shortcuts: <kbd>Ctrl</kbd>+<kbd>N</kbd> new, <kbd>Esc</kbd> close, <kbd>Ctrl</kbd>+<kbd>1</kbd>..<kbd>4</kbd> switch tabs</li>
+                        <li><i class="fas fa-check"></i> Window remembers its size and position between launches</li>
+                    </ul>
+                    <div class="cta-row" style="margin-top: 24px;">
+                        <a class="btn btn-primary" href="#download">
+                            <i class="fa-brands fa-windows"></i> Download for Windows
+                        </a>
+                    </div>
+                </div>
+
+                <!-- TODO: replace this CSS mockup with a real screenshot of
+                     the desktop app once one is available, e.g.:
+                     <img src="assets/desktop-screenshot.png" alt="..." class="desktop-shot" /> -->
+                <div class="desktop-mock" aria-hidden="true">
+                    <div class="desktop-mock-bar">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <div class="desktop-mock-body">
+                        <div class="desktop-mock-rail">
+                            <i class="fas fa-home"></i>
+                            <i class="fas fa-users"></i>
+                            <i class="fas fa-receipt"></i>
+                            <i class="fas fa-gear"></i>
+                        </div>
+                        <div class="desktop-mock-list">
+                            <div class="desktop-mock-row">احمد ولی</div>
+                            <div class="desktop-mock-row desktop-mock-row--active">محمد یوسف</div>
+                            <div class="desktop-mock-row">عبدالله</div>
+                            <div class="desktop-mock-row">فردوس</div>
+                            <div class="desktop-mock-row">ولی خان</div>
+                        </div>
+                        <div class="desktop-mock-detail">
+                            <div class="desktop-mock-field"></div>
+                            <div class="desktop-mock-field"></div>
+                            <div class="desktop-mock-field desktop-mock-field--wide"></div>
+                            <div class="desktop-mock-field"></div>
+                            <div class="desktop-mock-cta">Save customer</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- ==================== Download ==================== -->
     <section class="section" id="download">
         <div class="container">
@@ -273,20 +335,23 @@
                     </div>
                 </a>
 
-                <a class="download-card" href="https://github.com/ahmadgul12/khayat_app/releases" target="_blank" rel="noopener">
+                <a class="download-card download-card--featured" href="downloads/KhayatAppSetup.exe" download>
+                    <span class="download-badge">New</span>
                     <i class="fa-brands fa-windows download-icon"></i>
                     <div>
                         <div class="download-tier">Get it for</div>
                         <div class="download-name">Windows 10 / 11</div>
-                        <div class="download-meta">Latest installer on GitHub Releases</div>
+                        <div class="download-meta">Direct download &middot; <code>KhayatAppSetup.exe</code></div>
                     </div>
                 </a>
             </div>
 
             <p class="downloads-note">
-                On Windows, follow the instructions in the GitHub release notes to install. We're
-                working on a signed installer — for now you may need to allow the installer in
-                Windows SmartScreen.
+                Windows users: clicking the button above downloads <code>KhayatAppSetup.exe</code>
+                directly. Run it to install Khayat. If Windows SmartScreen warns about an
+                unrecognized publisher, click <strong>More info → Run anyway</strong> — the
+                installer isn't code-signed yet but the source is public on
+                <a href="https://github.com/ahmadgul12/khayat_app" target="_blank" rel="noopener">GitHub</a>.
             </p>
         </div>
     </section>
@@ -343,16 +408,20 @@
                     <p>Yes. Everything is stored locally first using Hive. Cloud sync runs in the background whenever you're online.</p>
                 </details>
                 <details>
-                    <summary>Which thermal printers are supported?</summary>
-                    <p>On Android &amp; iOS, any standard 58mm or 80mm Bluetooth ESC/POS printer. On Windows, any network thermal printer that listens on TCP port 9100 (or a custom port).</p>
+                    <summary>Which printers are supported?</summary>
+                    <p>On Android &amp; iOS, any standard 58mm or 80mm Bluetooth ESC/POS thermal printer. On Windows, <strong>any printer Windows itself can see</strong> — laser, inkjet, USB or network thermal, even &ldquo;Microsoft Print to PDF&rdquo; — through the standard system print dialog.</p>
                 </details>
                 <details>
-                    <summary>Will my data be safe if I switch phones?</summary>
-                    <p>Sign in with the same account on the new device — your customers, orders, and measurements sync down automatically.</p>
+                    <summary>Will my data be safe if I switch phones or computers?</summary>
+                    <p>Sign in with the same account on the new device — your customers, orders, and measurements sync down automatically. Your data is the same whether you open it on Android, iOS, or the Windows desktop app.</p>
                 </details>
                 <details>
                     <summary>Can I use Khayat on my shop computer?</summary>
-                    <p>Yes — install the Windows version. The phone-shaped layout keeps the UI familiar on desktop and you can use a network thermal printer.</p>
+                    <p>Yes — install the Windows desktop app. It's not just the phone UI shown on a bigger screen: there's a sidebar with the main sections, a list&nbsp;+&nbsp;detail split on the customer and order pages so you can edit without losing your place in the list, right-click context menus, and keyboard shortcuts (<kbd>Ctrl</kbd>+<kbd>N</kbd> for new, <kbd>Esc</kbd> to close, <kbd>Ctrl</kbd>+<kbd>1</kbd>..<kbd>4</kbd> to jump between tabs).</p>
+                </details>
+                <details>
+                    <summary>Do I need a thermal printer for the Windows version?</summary>
+                    <p>No. The Windows app prints through the OS print dialog, so any printer your computer is already configured to use will work. A thermal receipt printer is still the nicest experience, but a regular laser or inkjet works fine on letter or A4 paper.</p>
                 </details>
             </div>
         </div>

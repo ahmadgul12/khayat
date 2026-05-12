@@ -37,6 +37,7 @@
             <nav class="nav-links" id="navLinks">
                 <a href="#features">ځانګړتیاوې</a>
                 <a href="#screens">پردې</a>
+                <a href="#desktop">ډیسکټاپ</a>
                 <a href="#download">ډاونلوډ</a>
                 <a href="#languages">ژبې</a>
                 <a href="#contact">اړیکه</a>
@@ -152,7 +153,7 @@
                 <article class="feature">
                     <div class="feature-icon feature-icon--blue"><i class="fas fa-print"></i></div>
                     <h3>د رسید چاپ</h3>
-                    <p>په اندرویډ او iOS کې مستقیم بلوتوث ترموي چاپګر ته چاپ، او په وینډوز کې د شبکې ESC/POS چاپګرونو ته.</p>
+                    <p>په اندرویډ او iOS کې مستقیم د بلوتوث ترموي چاپګر ته چاپ کوي، او په وینډوز کې د سیسټم چاپ ډیالوګ له لارې هر نصب شوي چاپګر ته.</p>
                 </article>
 
                 <article class="feature">
@@ -244,6 +245,67 @@
         </div>
     </section>
 
+    <!-- Desktop callout -->
+    <section class="section section--alt" id="desktop">
+        <div class="container">
+            <div class="desktop-callout">
+                <div>
+                    <span class="eyebrow"><i class="fa-brands fa-windows"></i> اوس په وینډوز کې</span>
+                    <h2>یو ریښتینی ډیسکټاپ اپ — نه یوازې د موبایل UI په لوی پرده.</h2>
+                    <p class="muted">
+                        د وینډوز نسخه د موږک او کیبورډ لپاره ځان بیا تنظیموي. هماغه معلومات،
+                        هماغه حساب، هماغه پښتو / دري / انګلیسي &mdash; د دوکان د کاونټر لپاره
+                        بیا ډیزاین شوي.
+                    </p>
+                    <ul class="check-list">
+                        <li><i class="fas fa-check"></i> د څنډې نیویګیشن: کور، پیرودونکي، فرمایشونه، تنظیمات</li>
+                        <li><i class="fas fa-check"></i> د لیست&ndash;تفصیل لید: په کیڼ کې لیست، په ښي کې د سمون فورمه</li>
+                        <li><i class="fas fa-check"></i> د وینډوز اصلي چاپ ډیالوګ &mdash; له هر چاپګر سره کار کوي</li>
+                        <li><i class="fas fa-check"></i> د کتارونو پر سر د ښیې کلیک مینوګانې</li>
+                        <li><i class="fas fa-check"></i> شارټ‌کټونه: <kbd>Ctrl</kbd>+<kbd>N</kbd> نوی، <kbd>Esc</kbd> بندول، <kbd>Ctrl</kbd>+<kbd>1</kbd>..<kbd>4</kbd> د ټب بدلون</li>
+                        <li><i class="fas fa-check"></i> کړکۍ د چلولو ترمنځ خپله اندازه او ځای یادوي</li>
+                    </ul>
+                    <div class="cta-row" style="margin-top: 24px;">
+                        <a class="btn btn-primary" href="#download">
+                            <i class="fa-brands fa-windows"></i> د وینډوز لپاره ډاونلوډ
+                        </a>
+                    </div>
+                </div>
+
+                <!-- TODO: replace this CSS mockup with a real screenshot of
+                     the desktop app once one is available, e.g.:
+                     <img src="../assets/desktop-screenshot.png" alt="..." class="desktop-shot" /> -->
+                <div class="desktop-mock" aria-hidden="true">
+                    <div class="desktop-mock-bar">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <div class="desktop-mock-body">
+                        <div class="desktop-mock-rail">
+                            <i class="fas fa-home"></i>
+                            <i class="fas fa-users"></i>
+                            <i class="fas fa-receipt"></i>
+                            <i class="fas fa-gear"></i>
+                        </div>
+                        <div class="desktop-mock-list">
+                            <div class="desktop-mock-row">احمد ولی</div>
+                            <div class="desktop-mock-row desktop-mock-row--active">محمد یوسف</div>
+                            <div class="desktop-mock-row">عبدالله</div>
+                            <div class="desktop-mock-row">فردوس</div>
+                            <div class="desktop-mock-row">ولی خان</div>
+                        </div>
+                        <div class="desktop-mock-detail">
+                            <div class="desktop-mock-field"></div>
+                            <div class="desktop-mock-field"></div>
+                            <div class="desktop-mock-field desktop-mock-field--wide"></div>
+                            <div class="desktop-mock-field"></div>
+                            <div class="desktop-mock-cta">د پیرودونکي ساتل</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Download -->
     <section class="section" id="download">
         <div class="container">
@@ -272,20 +334,24 @@
                     </div>
                 </a>
 
-                <a class="download-card" href="https://github.com/ahmadgul12/khayat_app/releases" target="_blank" rel="noopener">
+                <a class="download-card download-card--featured" href="../downloads/KhayatAppSetup.exe" download>
+                    <span class="download-badge">نوی</span>
                     <i class="fa-brands fa-windows download-icon"></i>
                     <div>
                         <div class="download-tier">ترلاسه کړئ</div>
                         <div class="download-name">وینډوز ۱۰ / ۱۱</div>
-                        <div class="download-meta">د GitHub Releases وروستی نصبوونکی</div>
+                        <div class="download-meta">مستقیم ډاونلوډ &middot; <code>KhayatAppSetup.exe</code></div>
                     </div>
                 </a>
             </div>
 
             <p class="downloads-note">
-                په وینډوز کې، د ریلیز یاداښتونو کې ښوول شوې لارښوونې تعقیب کړئ. موږ د لاسلیک‌شوي
-                نصبوونکي پر کار یو — د دې ترمنځ، تاسو ته اړتیا لرئ نصبوونکي ته د Windows
-                SmartScreen له لارې اجازه ورکړئ.
+                د وینډوز کاروونکي: پر پورتني تڼۍ کلیک د <code>KhayatAppSetup.exe</code> په مستقیمه
+                توګه ډاونلوډ کوي. د خیاط نصبولو لپاره یې چلوئ. که چېرې Windows SmartScreen
+                خبرتیا ورکړي، پر <strong>More info → Run anyway</strong> کلیک وکړئ — نصبوونکی
+                لاسلیک شوی نه‌دی، خو سرچینه یې په
+                <a href="https://github.com/ahmadgul12/khayat_app" target="_blank" rel="noopener">GitHub</a>
+                کې عامه ده.
             </p>
         </div>
     </section>
@@ -341,16 +407,20 @@
                     <p>هو. هر څه لومړی د Hive له لارې په محلي ډول ساتل کیږي. کلاوډ همغاړی په شالید کې هغه وخت چلیږي چې انټرنیټ ولرئ.</p>
                 </details>
                 <details>
-                    <summary>کوم ترموي چاپګرونه ملاتړ کیږي؟</summary>
-                    <p>په اندرویډ او iOS کې، هر معیاري ۵۸mm یا ۸۰mm بلوتوث ESC/POS چاپګر. په وینډوز کې، هر شبکې ترموي چاپګر چې د TCP پر پورټ ۹۱۰۰ (یا د ګمرکي پورټ) سمعت کوي.</p>
+                    <summary>کوم چاپګرونه ملاتړ کیږي؟</summary>
+                    <p>په اندرویډ او iOS کې، هر معیاري ۵۸mm یا ۸۰mm بلوتوث ESC/POS ترموي چاپګر. په وینډوز کې، <strong>هر هغه چاپګر چې وینډوز یې پیژني</strong> — لیزر، انک‌جیټ، USB یا د شبکې ترموي، حتی &laquo;Microsoft Print to PDF&raquo; — د معیاري سیسټم چاپ ډیالوګ له لارې.</p>
                 </details>
                 <details>
-                    <summary>که موبایل بدل کړم، ایا زما معلومات خوندي وي؟</summary>
-                    <p>په نوي وسیله کې همدې حساب سره ننوځي — ستاسو پیرودونکي، فرمایشونه او اندازې په اوتومات ډول راښکته کیږي.</p>
+                    <summary>که موبایل یا کمپیوټر بدل کړم، ایا زما معلومات خوندي وي؟</summary>
+                    <p>په نوي وسیله کې همدې حساب سره ننوځي — ستاسو پیرودونکي، فرمایشونه او اندازې په اوتومات ډول راښکته کیږي. ستاسو معلومات هماغه دي چې په اندرویډ، iOS یا د وینډوز ډیسکټاپ اپ کې یې پرانیځئ.</p>
                 </details>
                 <details>
                     <summary>آیا خیاط زما د دوکان په کمپیوټر کې کار کولی شم؟</summary>
-                    <p>هو — د وینډوز نسخه نصب کړئ. د موبایل غوندې ډیزاین په ډیسکټاپ کې UI آشنا ساتي او تاسو شبکې ترموي چاپګر کارولی شئ.</p>
+                    <p>هو — د وینډوز ډیسکټاپ اپ نصب کړئ. دا یوازې د موبایل UI د لوی پرده پرځای ښودل ندي: یو څنډنی نوار د اصلي برخو لپاره شته، د پیرودونکو او فرمایشونو پاڼو کې د لیست&nbsp;+&nbsp;تفصیل جلا کیدنه، د ښیې کلیک مینوګانې، او د کیبورډ شارټ‌کټونه (<kbd>Ctrl</kbd>+<kbd>N</kbd> د نوي لپاره، <kbd>Esc</kbd> د بندولو لپاره، <kbd>Ctrl</kbd>+<kbd>1</kbd>..<kbd>4</kbd> د ټبونو ترمنځ بدلون).</p>
+                </details>
+                <details>
+                    <summary>آیا د وینډوز نسخې لپاره ترموي چاپګر ته اړتیا لرم؟</summary>
+                    <p>نه. د وینډوز اپ د OS چاپ ډیالوګ له لارې چاپ کوي، نو هر هغه چاپګر چې ستاسو کمپیوټر یې مخکې له مخکې اداره کوي ښه کار کوي. د ترموي رسید چاپګر لاهم تر ټولو ښه تجربه ده، خو عادي لیزر یا انک‌جیټ په Letter یا A4 پاڼو کې ښه چلیږي.</p>
                 </details>
             </div>
         </div>
